@@ -32,13 +32,14 @@ The dataset contains sales order data including:
 5. Built KPI cards and interactive visuals
 
 ## Key KPIs
-- Total Sales
-- Number of Orders
-- Average Order Value
-- Number of Customers
-- Sales by Country
-- Sales by Product Line
-- Sales Over Time
+![-Deal Distribution](images/deal_size_distribution.png)
+![-Monthly Performance 2004](images/monthly_performance_2004.pngg)
+![-Sales by Country](images/sales_by_country.png)
+![-Sales by Country Map](images/sales_by_country_map.png)
+![-Sales by Product Line](images/sales_by_product_line.pngg)
+![-Sales over Time](images/sales_over_time.png)
+![-Top Customers](images/top_customers.png)
+
 
 ## Dashboard Preview
 ![Dashboard Overview](images/dashboard_overview.png)

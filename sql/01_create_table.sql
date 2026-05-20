@@ -1,0 +1,28 @@
+CREATE TABLE IF NOT EXISTS public."Sales"
+(
+	"ORDERNUMBER" integer,
+    "QUANTITYORDERED" integer,
+    "PRICEEACH" real,
+    "ORDERLINENUMBER" integer,
+    "SALES" real,
+	"ORDERDATE" text COLLATE pg_catalog."default",
+    "STATUS" text COLLATE pg_catalog."default",
+	"QTR_ID" integer,
+    "MONTH_ID" integer,
+    "YEAR_ID" integer,
+    "PRODUCTLINE" text COLLATE pg_catalog."default",
+    "MSRP" integer,
+    "PRODUCTCODE" text COLLATE pg_catalog."default",
+    "CUSTOMERNAME" text COLLATE pg_catalog."default",
+    "PHONE" text COLLATE pg_catalog."default",
+    "ADDRESSLINE1" text COLLATE pg_catalog."default",
+    "ADDRESSLINE2" text COLLATE pg_catalog."default",
+    "CITY" text COLLATE pg_catalog."default",
+    "STATE" text COLLATE pg_catalog."default",
+    "POSTALCODE" text COLLATE pg_catalog."default",
+    "COUNTRY" text COLLATE pg_catalog."default",
+    "TERRITORY" text COLLATE pg_catalog."default",
+    "CONTACTLASTNAME" text COLLATE pg_catalog."default",
+    "CONTACTFIRSTNAME" text COLLATE pg_catalog."default",
+    "DEALSIZE" text COLLATE pg_catalog."default"   
+)
